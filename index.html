@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arena P. Stefano: quadra de areia em Tianguá</title>
+<meta name="claude:search" content="Site interativo da Arena P. Stefano, quadra de areia coberta em Tianguá (CE). A pessoa entra na arena rolando a página, troca de esporte, escolhe dia e hora e manda o pedido de reserva pelo WhatsApp. Quadra 3D vermelha, bola que muda conforme o esporte. Landing page, reserva de quadra, beach tennis, vôlei, futevôlei.">
+<meta name="description" content="Quadra de areia coberta para beach tennis, vôlei e futevôlei em Tianguá, Ceará. Escolha o dia e a hora e peça sua reserva pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#dc2417">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Arena P. Stefano: quadra de areia em Tianguá">
+<meta property="og:description" content="Beach tennis, vôlei e futevôlei em quadra coberta. Escolha o dia e a hora e peça sua reserva pelo WhatsApp.">
+<meta property="og:url" content="https://alissonreis28.github.io/previa-arena-p-stefano/">
+<meta property="og:image" content="https://alissonreis28.github.io/previa-arena-p-stefano/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" type="image/webp" href="img/capaPC.webp" media="(min-aspect-ratio:4/5)">
+<link rel="preload" as="image" type="image/webp" href="img/capaCel.webp" media="not all and (min-aspect-ratio:4/5)">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Arena P. Stefano","telephone":"+55 88 99733-3852","address":{"@type":"PostalAddress","streetAddress":"Rua Jaime de Vasconcelos Correa, 269, Frecheiras","addressLocality":"Tianguá","addressRegion":"CE","addressCountry":"BR"},"sameAs":["https://www.instagram.com/arenap.stefano"]}</script>
+<style>
+:root{color-scheme:light;--red:#dc2417;--fundo:#8f0f07;--areia:#e3c9a0;--preto:#170503;--bola:none;--g:clamp(20px,4.4vw,64px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--red);color:#fff;font:400 17px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,fieldset{margin:0;padding:0;border:0}
+h1,h2{font-weight:700;font-stretch:112%;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+h2{font-size:clamp(2.5rem,6.6vw,5.6rem)}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
+img{display:block;max-width:100%}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:12px;background:#fff;color:#b5170c;font-weight:700;text-decoration:none;text-align:center;line-height:1.15;transition:transform .18s,background .18s}
+.bt:active{transform:scale(.96)}
+.bt.p{background:var(--preto);color:#fff}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.claro :focus-visible{outline-color:var(--preto)}
+@media(hover:hover){.bt:hover{background:#ffe3df}.bt.p:hover{background:#3b0f0a}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:fixed;z-index:20;inset:0 0 auto;display:flex;align-items:center;gap:28px;padding:10px var(--g);transition:background .3s}
+header.cheio{background:var(--red)}
+header .logo img{width:112px;height:auto}
+header nav{margin-left:auto;display:none;gap:30px;position:relative}
+header nav a{text-decoration:none;font-weight:600;padding:12px 0}
+header nav i{position:absolute;left:0;bottom:-2px;width:14px;height:14px;margin-left:-7px;background:var(--bola) center/contain no-repeat;opacity:0}
+header .bt{margin-left:auto;min-height:44px;padding:0 18px;font-size:15px}
+@media(min-width:900px){header nav{display:flex}header .bt{margin-left:0}header .logo img{width:136px}}
+
+.palco{position:relative}
+.cena{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:var(--red)}
+.cena>picture img,.cena canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cena canvas{opacity:0;transition:opacity .5s;touch-action:pan-y}
+.cena canvas.on{opacity:1}
+.cena::before{content:"";position:absolute;z-index:1;inset:45% 0 0;background:linear-gradient(transparent,#b8170ccc);opacity:var(--som,1);pointer-events:none}
+.cena::after{content:"";position:absolute;z-index:1;inset:auto 0 0;height:45%;background:linear-gradient(transparent,var(--areia) 92%);opacity:var(--fim,0);pointer-events:none}
+.real{display:none}
+.anda .real{display:block;position:absolute;inset:0;z-index:1;visibility:hidden;clip-path:circle(var(--ra,0%) at var(--bx,50%) var(--by,40%))}
+.real img{width:100%;height:100%;object-fit:cover}
+.voo{display:none}
+.voa .voo{display:block;position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;opacity:0;visibility:hidden}
+.cena canvas.voo{transition:none}
+.voa .real{clip-path:none}
+.voa .palco{height:330vh!important}
+.real::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#2a0a04b8)}
+.capa{position:absolute;z-index:2;inset:auto 0 0;padding:0 var(--g) max(26px,env(safe-area-inset-bottom));display:grid;gap:18px;pointer-events:none}
+.capa>*>*{pointer-events:auto}
+.capa h1{font-size:clamp(2.75rem,12.4vw,4.4rem);pointer-events:none}
+.capa p{font-size:18px;font-weight:500;line-height:1.35;pointer-events:none;margin-bottom:16px;max-width:30em}
+.esp{display:grid;grid-template-columns:1.42fr 1fr 1.2fr;gap:4px;padding:4px;border-radius:14px;background:#7d0d07}
+.esp button{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:0 6px;border-radius:10px;font-weight:600;font-size:15px;line-height:1.1;transition:background .2s,color .2s}
+.esp button::before{content:"";flex:none;width:20px;height:20px;background:var(--b) center/contain no-repeat}
+.esp button[aria-pressed=true]{background:#fff;color:#b5170c}
+.capa .bt{width:100%;margin-top:10px}
+.ln{padding-bottom:.16em;margin-bottom:-.16em}
+.frase{display:none}
+.anda .palco{height:430vh}
+.anda .cena{position:sticky;top:0}
+.anda .frase{display:block;position:absolute;z-index:2;inset:auto var(--g) 12%;font-size:clamp(2.5rem,7.4vw,6.6rem);max-width:11em;pointer-events:none;visibility:hidden}
+.anda #f1{inset:13% var(--g) auto}
+@media(min-width:900px){
+ .capa{grid-template-columns:1fr 400px;align-items:end;gap:60px;padding-bottom:52px}
+ .capa h1{font-size:clamp(4.4rem,7.6vw,8.4rem)}
+}
+@media(max-height:640px) and (max-width:899px){.capa h1{font-size:2.5rem}}
+@media(max-width:350px){.capa h1{font-size:2.2rem}.capa p{font-size:16px}.esp button{font-size:14px;gap:5px;padding:0 4px}.esp button::before{width:16px;height:16px}.anda #f1{font-size:2.1rem}}
+/* celular deitado: título de um lado, escolha do outro */
+@media(max-height:560px) and (orientation:landscape){
+ .cena{min-height:280px}
+ .capa{grid-template-columns:1fr minmax(290px,42%);align-items:end;gap:24px;padding-bottom:max(16px,env(safe-area-inset-bottom))}
+ .capa h1{font-size:clamp(1.9rem,11vh,3.2rem)}
+ .capa p{display:none}
+ .anda .frase{font-size:clamp(2rem,13vh,3.6rem)}
+ .anda #f1{top:76px}
+}
+</style>
+<header id="topo">
+ <a class="logo" href="#inicio" aria-label="Arena P. Stefano, início"><img src="img/logo.webp" width="722" height="304" alt="Arena P. Stefano"></a>
+ <nav aria-label="Seções"><a href="#aulas">Aulas</a><a href="#dia">Day use</a><a href="#chegar">Como chegar</a><i></i></nav>
+ <a class="bt" href="#reserva">Reservar quadra</a>
+</header>
+<main>
+<section class="palco" id="inicio">
+ <div class="cena">
+  <picture><source media="(min-aspect-ratio:4/5)" srcset="img/capaPC.webp"><img src="img/capaCel.webp" alt="Desenho da quadra de areia coberta, com a rede montada e a bola no ar"></picture>
+  <canvas id="quadra" aria-hidden="true"></canvas>
+  <canvas class="voo" id="voo" width="720" height="1280" aria-hidden="true"></canvas>
+  <div class="real"><picture><source media="(min-aspect-ratio:4/5)" srcset="img/realPC.webp"><img fetchpriority="low" src="img/realCel.webp" alt="A quadra da Arena P. Stefano por dentro, com o telhado em arco, a rede montada e gente jogando"></picture></div>
+  <div class="capa">
+   <h1 id="titulo">Sua quadra de areia em Tianguá</h1>
+   <div>
+    <p>Beach tennis, vôlei e futevôlei em quadra coberta. O que vai ser hoje?</p>
+    <div class="esp" role="group" aria-label="Escolha o esporte"></div>
+    <a class="bt" href="#reserva">Escolher dia e hora</a>
+   </div>
+  </div>
+  <h2 class="frase" id="f1">Sol forte ou chuva não cancelam o teu jogo.</h2>
+  <h2 class="frase" id="f2">Agora é a sua vez de sacar.</h2>
+ </div>
+</section>
+
+<style>
+#reserva{background:var(--areia);color:var(--preto);padding:clamp(56px,9vw,120px) var(--g) clamp(72px,9vw,130px)}
+#reserva>div{max-width:1240px;margin:auto;display:grid;gap:36px}
+#pedido{font-size:clamp(2.1rem,5.6vw,4.9rem)}
+#pedido .j{white-space:nowrap}
+#pedido b{font-weight:inherit;display:inline-block;color:#b5170c;border-bottom:.06em solid currentColor;line-height:1.02}
+.campos{display:grid;gap:30px}
+.campos legend,.campos label{font-weight:700;margin-bottom:12px;display:block;padding:0}
+#reserva .esp{background:#c9aa79;max-width:520px}
+#reserva .esp button[aria-pressed=true]{background:var(--preto);color:#fff}
+.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:560px}
+.dias button{min-height:68px;border-radius:10px;padding:0;line-height:1.15;font-size:14px;transition:background .2s}
+.dias button strong{display:block;font-size:22px;font-stretch:112%}
+.dias button[aria-pressed=true]{background:var(--preto);color:#fff}
+.linha{max-width:560px}
+.linha label{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.linha output{font-size:26px;font-stretch:112%}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:56px;margin:0;background:linear-gradient(#fff,#fff) center/100% 6px no-repeat;cursor:grab}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:48px;height:48px;border:0;background:var(--bola) center/contain no-repeat;transform:rotate(var(--giro,0deg));filter:drop-shadow(0 4px 3px #6b4a1a88)}
+input[type=range]::-moz-range-thumb{width:48px;height:48px;border:0;background:var(--bola) center/contain no-repeat;transform:rotate(var(--giro,0deg))}
+.pontas{display:flex;justify-content:space-between;font-size:15px}
+.tempo{display:flex;gap:4px}
+.tempo button{min-height:48px;padding:0 20px;border-radius:10px;font-weight:600}
+.tempo button[aria-pressed=true]{background:var(--preto);color:#fff}
+.campos button:disabled{opacity:.38;cursor:not-allowed}
+.nome{max-width:560px}
+.nome input{width:100%;min-height:54px;padding:0 16px;border:2px solid var(--preto);border-radius:10px;background:#fff;color:var(--preto);font:inherit}
+.envia .aviso{margin:0 0 12px;font-weight:700;color:#8f0f07}.envia .aviso:empty{display:none}
+.envia .bt{width:100%;min-height:62px;font-size:18px}
+.envia p{font-size:15px;margin-top:12px;max-width:38em}
+/* celular: o botão do WhatsApp acompanha a pessoa enquanto ela escolhe */
+@media(max-width:899px){
+ html{scroll-padding-bottom:96px}
+ .campos{display:flex;flex-direction:column;gap:24px}
+ .envia{display:contents}
+ .envia .bt{position:sticky;z-index:2;bottom:12px;padding:0 12px;white-space:nowrap;box-shadow:0 0 0 12px var(--areia),0 14px 0 12px var(--areia)}
+ .envia .aviso{position:sticky;z-index:2;bottom:86px;margin:0;padding:12px 0;background:var(--areia)}
+ .envia p:not(.aviso){position:relative;z-index:3;margin-top:-8px}
+}
+@media(max-width:899px) and (max-height:560px){.envia .bt{min-height:48px}.envia .aviso{bottom:72px}}
+@media(min-width:900px){#reserva>div{grid-template-columns:1.1fr 1fr;gap:70px;align-items:start}#pedido{position:sticky;top:120px;font-size:clamp(3rem,4.7vw,4.7rem)}.envia .bt{width:auto;padding:0 38px}}
+</style>
+<section id="reserva" class="claro">
+ <div>
+  <h2 id="pedido" aria-live="polite">Quero jogar <b data-v="esp">beach tennis</b> <b data-v="dia">hoje</b> às <span class="j"><b data-v="hora">19h</b>,</span> por <span class="j"><b data-v="tempo">1 hora</b>.</span></h2>
+  <div class="campos">
+   <fieldset><legend>Esporte</legend><div class="esp" role="group" aria-label="Esporte da reserva"></div></fieldset>
+   <fieldset><legend>Dia</legend><div class="dias"></div></fieldset>
+   <div class="linha"><label for="hora">Horário<output for="hora" id="horaTxt">19h</output></label><input type="range" id="hora" min="6" max="21" step="1" value="19"><div class="pontas"><span id="deHora">6h</span><span id="ateHora">21h</span></div></div>
+   <fieldset><legend>Tempo de quadra</legend><div class="tempo"></div></fieldset>
+   <div class="nome"><label for="nome">Seu nome (opcional)</label><input id="nome" type="text" autocomplete="name" maxlength="60" enterkeyhint="done"></div>
+   <div class="envia"><p class="aviso" role="status"></p><a class="bt p" id="enviar" href="https://wa.me/5588997333852" target="_blank" rel="noopener">Pedir reserva no WhatsApp</a><p id="preco" hidden></p><p>A arena responde confirmando se o horário está livre.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#aulas{background:var(--red);padding:clamp(64px,9vw,130px) var(--g)}
+#aulas>div{max-width:1240px;margin:auto;display:grid;gap:34px}
+#aulas .txt p{font-size:19px;max-width:32em;margin-top:20px}
+.turma{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 18px;padding:22px 0;border-top:2px solid #fff;text-decoration:none}
+.turma:last-child{border-bottom:2px solid #fff}
+.turma strong{font-size:clamp(1.9rem,4vw,3.2rem);font-stretch:112%;letter-spacing:-.03em;line-height:1}
+.turma span{grid-row:2}
+.turma em{font-style:normal;grid-row:1/3;grid-column:2;background:#fff;color:#b5170c;font-weight:700;border-radius:12px;padding:15px 18px;font-size:15px;line-height:1.15;text-align:center}
+.foto{overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover}
+#aulas .foto{margin:0 calc(var(--g)*-1);aspect-ratio:10/11}
+@media(min-width:900px){#aulas>div{grid-template-columns:1.25fr 1fr;gap:34px 70px}#aulas .foto{grid-column:2;grid-row:1/3;margin:0 calc(var(--g)*-1) 0 0;aspect-ratio:auto;max-height:640px}}
+#dia{background:#fff;color:var(--preto)}
+#dia .foto{height:min(86vw,620px)}
+#dia .c{max-width:1240px;margin:auto;padding:clamp(48px,7vw,96px) 0;width:calc(100% - var(--g)*2);display:grid;gap:44px}
+#dia p{font-size:19px;margin:18px 0 24px;max-width:28em}
+#dia h2{color:#b5170c}
+.come{list-style:none;font-size:clamp(2rem,4.4vw,3.6rem);font-weight:700;font-stretch:112%;letter-spacing:-.03em;line-height:1.12}
+.come+p{margin-bottom:0!important}
+@media(min-width:900px){#dia{display:grid;grid-template-columns:1fr 1.25fr}#dia .foto{height:100%;max-height:none}#dia .c{margin:0;width:auto;padding-inline:70px var(--g);align-content:center;gap:56px}}
+</style>
+<section id="aulas">
+ <div>
+  <div class="txt"><h2>Nunca jogou na areia? Comece com uma aula experimental.</h2><p>As aulas de vôlei de praia são com José Neto e têm turma para criança e para adulto. Você escolhe o horário que cabe na sua semana.</p></div>
+  <div class="foto"><img src="img/neto.webp" width="900" height="998" loading="lazy" alt="José Neto sorrindo na areia da arena, com apito no pescoço, ao lado da rede"></div>
+  <div>
+   <a class="turma" data-m="Quero agendar uma aula experimental de vôlei de praia para criança. Quais são os horários das turmas?"><strong>Criança</strong><span>3 turmas</span><em>Agendar<br>aula</em></a>
+   <a class="turma" data-m="Quero agendar uma aula experimental de vôlei de praia para adulto. Quais são os horários das turmas?"><strong>Adulto</strong><span>2 turmas</span><em>Agendar<br>aula</em></a>
+  </div>
+ </div>
+</section>
+<style>
+.grito{position:relative;margin:0;background:#17110c;height:min(118vw,92vh);overflow:hidden}
+.grito img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.grito::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#170503d9)}
+.grito h2{position:absolute;z-index:1;left:var(--g);right:var(--g);bottom:26px;font-size:clamp(3.4rem,15vw,6rem)}
+@media(min-width:900px){.grito{height:min(56vw,820px);display:grid;grid-template-columns:1fr 1fr;background:#8f0f07}.grito::after{display:none}.grito h2{position:static;order:-1;align-self:end;padding:0 0 60px var(--g);font-size:clamp(5rem,9vw,9.5rem)}}
+.cred{font-size:14px!important;margin:10px 0 0!important}
+#dia video{display:block;width:100%;height:100%;object-fit:cover}
+#dia .c{align-items:start}
+.acai{display:grid;gap:18px}.acai .foto{height:auto!important;aspect-ratio:4/5;margin:0 calc(var(--g)*-1)}
+.acai h3{font-size:clamp(2.2rem,5vw,3.8rem);font-stretch:112%;letter-spacing:-.03em;line-height:1;color:#4b1478}
+@media(min-width:900px){.acai{grid-template-columns:260px 1fr;gap:34px;align-items:center}.acai .foto{margin:0}}
+</style>
+<figure class="grito"><img src="img/grito.webp" width="1000" height="1113" loading="lazy" alt="Jogador comemorando um ponto na areia da arena"><h2>Sem choro, só jogo.</h2></figure>
+<section id="dia" class="claro">
+ <div class="foto"><img src="img/day.webp" width="900" height="780" loading="lazy" alt="Quadra coberta com jogadores na areia e a lanchonete ao fundo"></div>
+ <div class="c">
+  <div><h2>Day use por R$ 10</h2><p>Chama a turma e vem passar o dia na arena. Os dias e as condições a gente passa no WhatsApp.</p><a class="bt p" data-m="Quero saber como funciona o day use: dias, horário e condições.">Perguntar sobre o day use</a></div>
+  <div class="acai"><div class="foto"><video id="acai" src="acai.mp4" poster="img/acai.webp" muted loop playsinline preload="none" aria-label="Tigela de açaí sendo montada com frutas"></video></div>
+   <div><h3>E depois do jogo, açaí na arena.</h3><p style="margin-bottom:0">Também tem espetinho, sushi e salgado.</p><p class="cred"><a href="https://www.instagram.com/acai_naarenaa" target="_blank" rel="noopener">@acai_naarenaa</a>. Vídeo de @luria_amorim.</p></div></div>
+ </div>
+</section>
+
+<style>
+#chegar{background:var(--fundo)}
+#chegar .c{max-width:1240px;margin:auto;width:calc(100% - var(--g)*2);padding:clamp(64px,9vw,120px) 0 56px;display:grid;gap:34px}
+#chegar h2{max-width:12em}
+#chegar .c>p,#chegar .marca p{font-size:19px;max-width:34em}
+.rotas{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px}
+.rotas .bt{padding:0 12px}
+.rotas button{grid-column:1/-1;justify-self:start;padding:0;min-height:48px;text-decoration:underline;text-underline-offset:4px}
+.marca{display:grid;gap:18px;margin-top:40px;justify-items:start}
+.marca h3{font-size:clamp(1.8rem,3.6vw,3rem);font-stretch:112%;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+.marca .foto{width:calc(100% + var(--g)*2);margin:0 calc(var(--g)*-1);aspect-ratio:4/5}
+.marca canvas{display:block;width:100%;height:100%;background:#b9b2a8}
+@media(min-width:900px){.marca{grid-template-columns:1.2fr 1fr;gap:20px 70px;align-items:center}.marca .foto{grid-row:1;width:100%;margin:0}}
+footer{border-top:2px solid #c4473d;padding:28px var(--g) max(34px,env(safe-area-inset-bottom));font-size:15px;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center}
+footer a{padding:12px 0}
+footer span:last-child{margin-left:auto}
+@media(max-width:899px){footer{display:grid;gap:2px}footer span{padding:6px 0}footer span:last-child{margin:0}}
+</style>
+<section id="chegar">
+ <div class="c">
+  <h2>Rua Jaime de Vasconcelos Correa, 269</h2>
+  <p>Frecheiras, Tianguá, Ceará.</p>
+  <div class="rotas">
+   <a class="bt" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Rua%20Jaime%20de%20Vasconcelos%20Correa%20269%20Frecheiras%20Tiangu%C3%A1%20CE">Ir pelo Google Maps</a>
+   <a class="bt" target="_blank" rel="noopener" href="https://waze.com/ul?q=Rua%20Jaime%20de%20Vasconcelos%20Correa%20269%20Tiangu%C3%A1%20CE&navigate=yes">Ir pelo Waze</a>
+   <button id="copiar">Copiar endereço</button>
+  </div>
+  <div class="marca">
+   <div class="foto"><canvas id="parede" width="600" height="750" role="img" aria-label="Passeio pela parede da quadra, mostrando as placas das empresas"></canvas></div>
+   <div style="display:grid;gap:18px;justify-items:start"><h3>Sua empresa na parede da quadra</h3><p>Role a página e ande pela parede. Quem joga, treina e assiste passa por essas placas em toda partida.</p><a class="bt" data-m="Quero saber como colocar a placa da minha empresa na arena.">Falar sobre placas</a></div>
+  </div>
+ </div>
+ <footer><a href="https://www.instagram.com/arenap.stefano" target="_blank" rel="noopener">Instagram @arenap.stefano</a><a data-m="Quero tirar uma dúvida.">WhatsApp (88) 99733-3852</a><span>Protótipo de apresentação</span><span>Alisson Reis | Sites e Apps</span></footer>
+</section>
+</main>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js"}}</script>
+<script>
+// Reserva e WhatsApp: funciona mesmo sem as bibliotecas de animação
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const FONE='5588997333852';
+// CONFIRMAR COM A ARENA. fecha = hora em que a quadra precisa estar livre. preco: ex. 'R$ 00 por hora'; vazio não aparece.
+const ABRE=6, FECHA=22, PRECO='';
+const svg=s=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'>${s}</svg>`)}")`;
+const volei=(a,b,c)=>svg(`<clipPath id='k'><circle cx='20' cy='20' r='19'/></clipPath><g clip-path='url(#k)'><path fill='${a}' d='M0 0h40v40H0z'/><path fill='${b}' d='M20 20C10 16 4 8 6-4L30-4C24 4 22 12 20 20zM20 20c8-6 18-8 26-2v26C38 34 30 26 20 20zM20 20c2 10-2 20-12 26L-6 34C6 32 14 28 20 20z'/><path fill='none' stroke='${c}' stroke-width='2' d='M20 20C14 14 11 6 13-2M20 20c-4-5-5-14 1-22M20 20c9-3 17-2 24 6M20 20c7 0 15 5 20 14M20 20c-1 9-6 16-14 20M20 20c3 8 3 15-2 22'/></g>`);
+const ESP={
+ bt:{nome:'beach tennis',curto:'Beach tennis',bola:svg(`<circle cx='20' cy='20' r='19' fill='#d5ea2c'/><path d='M7 6c9 7 9 21 0 28M33 6c-9 7-9 21 0 28' fill='none' stroke='#fff' stroke-width='3'/>`)},
+ vl:{nome:'vôlei',curto:'Vôlei',bola:volei('#ffd21f','#1f4fc4','#fff')},
+ fv:{nome:'futevôlei',curto:'Futevôlei',bola:volei('#fff','#1a1a1a','#e2574c')}
+};
+const sem=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const chave=d=>d.toDateString();
+let dias=[],hojeK='';
+const fazDias=()=>{const hoje=new Date();hojeK=chave(hoje);hoje.setHours(12,0,0,0);
+ dias=[...Array(7)].map((_,i)=>{const d=new Date(hoje);d.setDate(d.getDate()+i);const n=sem[d.getDay()];return{k:chave(d),d:d.getDate(),s:n.slice(0,3),fala:i==0?'hoje':i==1?'amanhã':(d.getDay()%6?'na ':'no ')+n,data:`${n}, ${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}`}});
+ $('.dias').innerHTML=dias.map((d,i)=>`<button type="button" data-d="${i}" aria-label="${d.data}">${d.s}<strong>${d.d}</strong></button>`).join('')};
+// primeira e última hora de início que cabem no dia i, para t+1 horas de quadra
+const de=i=>i?ABRE:Math.max(ABRE,new Date().getHours()+1), ate=t=>FECHA-t-1, cabe=(i,t)=>de(i)<=ate(t);
+const tempos=['1 hora','2 horas'];
+const e={esp:'bt',dia:new Date().getHours()>=19?1:0,hora:19,tempo:0};
+const zap=t=>`https://wa.me/${FONE}?text=${encodeURIComponent('Oi! Vim pelo site da Arena P. Stefano. '+t)}`;
+
+$$('[data-m]').forEach(a=>{a.href=zap(a.dataset.m);a.target='_blank';a.rel='noopener'});
+$$('.esp').forEach(g=>{g.innerHTML=Object.entries(ESP).map(([k,v])=>`<button type="button" data-e="${k}">${v.curto}</button>`).join('');$$('button',g).forEach(b=>b.style.setProperty('--b',ESP[b.dataset.e].bola))});
+fazDias();
+if(PRECO){$('#preco').textContent='Valor: '+PRECO;$('#preco').hidden=false}
+$('.tempo').innerHTML=tempos.map((t,i)=>`<button type="button" data-t="${i}">${t}</button>`).join('');
+
+const poe=(k,v)=>{const b=$(`#pedido [data-v=${k}]`);if(b.textContent===v)return;b.textContent=v;if(window.gsap&&document.documentElement.classList.contains('anda'))gsap.fromTo(b,{y:-14,rotation:-2},{y:0,rotation:0,duration:.5,ease:'bounce.out',overwrite:true})};
+const pinta=()=>{
+ if(!cabe(e.dia,0))e.dia=1;
+ if(!cabe(e.dia,e.tempo))e.tempo=0;
+ const h0=de(e.dia),h1=ate(e.tempo),hr=$('#hora'); e.hora=Math.min(h1,Math.max(h0,e.hora));
+ hr.min=h0;hr.max=h1;hr.value=e.hora; $('#deHora').textContent=h0+'h';$('#ateHora').textContent=h1>h0?h1+'h':'';
+ $$('.dias button').forEach((b,i)=>b.disabled=!cabe(i,0)); $$('.tempo button').forEach((b,t)=>b.disabled=!cabe(e.dia,t));
+ const v=ESP[e.esp],d=dias[e.dia],nome=$('#nome').value.trim();
+ $$('.esp button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.e==e.esp));
+ $$('.dias button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==e.dia));
+ $$('.tempo button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==e.tempo));
+ document.documentElement.style.setProperty('--bola',v.bola);
+ $('#hora').style.setProperty('--giro',(e.hora-6)*66+'deg');
+ $('#hora').setAttribute('aria-valuetext',e.hora+' horas'); $('#horaTxt').textContent=e.hora+'h';
+ poe('esp',v.nome);poe('dia',d.fala);poe('hora',e.hora+'h');poe('tempo',tempos[e.tempo]);
+ $('#enviar').href=zap(`Quero reservar a quadra para ${v.nome} ${d.fala} (${d.data.split(', ')[1]}), às ${e.hora}h, por ${tempos[e.tempo]}. ${nome?`Meu nome é ${nome}. `:''}Tem vaga?`);
+};
+// a aba pode ficar aberta por horas: refaz os dias e as horas livres. Devolve true se o pedido mudou.
+const atualiza=()=>{const k=dias[e.dia].k,h=e.hora,t=e.tempo;
+ if(chave(new Date())!==hojeK){fazDias();const i=dias.findIndex(d=>d.k===k);e.dia=Math.max(0,i)}
+ pinta();const mudou=dias[e.dia].k!==k||e.hora!==h||e.tempo!==t;
+ if(mudou)$('.aviso').textContent='O horário que você tinha escolhido já passou. Confira o novo pedido antes de enviar.';return mudou};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)atualiza()});
+addEventListener('pageshow',ev=>{if(ev.persisted)atualiza()}); setInterval(atualiza,60000);
+$('#enviar').addEventListener('click',ev=>{if(atualiza())ev.preventDefault();else $('.aviso').textContent=''});
+$('#nome').addEventListener('input',pinta);
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button'); if(!b)return;
+ if(b.dataset.e){const mudou=e.esp!=b.dataset.e;e.esp=b.dataset.e;pinta();if(mudou)dispatchEvent(new CustomEvent('esporte',{detail:e.esp}))}
+ else if(b.dataset.d){e.dia=+b.dataset.d;pinta()}
+ else if(b.dataset.t){e.tempo=+b.dataset.t;pinta()}
+});
+$('#hora').addEventListener('input',ev=>{e.hora=+ev.target.value;pinta()});
+$('#copiar').addEventListener('click',async ev=>{const b=ev.target;try{await navigator.clipboard.writeText('Rua Jaime de Vasconcelos Correa, 269, Frecheiras, Tianguá, CE');b.textContent='Endereço copiado'}catch{b.textContent='Não deu para copiar. Segure o dedo no endereço acima.'}});
+window.arena=e; pinta();
+window.claude?.hot?.snapshot?.(()=>({...e,nome:$('#nome').value}));
+window.claude?.hot?.ready?.(d=>{if(d&&ESP[d.esp]){const{nome,...o}=d;Object.assign(e,o);$('#nome').value=nome||'';pinta();dispatchEvent(new CustomEvent('esporte',{detail:e.esp}))}});
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js"></script>
+<script type="module">
+const $=s=>document.querySelector(s), raiz=document.documentElement;
+const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const S={p:0};            // progresso da caminhada, 0 a 1
+const emPe=()=>innerWidth/innerHeight<.8; let cel=emPe();   // em pé: usa o clipe do Flow
+const anima=window.gsap&&window.ScrollTrigger&&!calmo;
+
+const topo=$('#topo'); const barra=()=>topo.classList.toggle('cheio',scrollY>($('.palco').offsetHeight-innerHeight)*(raiz.classList.contains('voa')?.56:.62));
+addEventListener('scroll',barra,{passive:true});
+
+if(anima){
+ gsap.registerPlugin(ScrollTrigger); if(window.SplitText)gsap.registerPlugin(SplitText);
+ raiz.classList.add('anda');
+ let lenis;
+ if(window.Lenis){const l=lenis=new Lenis({anchors:true});l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+ const cena=$('.cena');
+ // clipe do celular: 16 quadros espalhados depois que a página abre; os outros só quando a pessoa começa a rolar
+ const F={q:0},NV=64,voos=[],cv=$('#voo').getContext('2d');let vooVisto=-1,pediu=false;
+ const desenhaVoo=()=>{let i=Math.round(F.q);while(i>0&&!(voos[i]?.complete&&voos[i].naturalWidth))i--;const q=voos[i];if(q?.naturalWidth&&i!==vooVisto){vooVisto=i;cv.drawImage(q,0,0,720,1280)}};
+ const baixa=i=>{if(voos[i])return;const im=voos[i]=new Image();im.onload=()=>{vooVisto=-1;desenhaVoo()};im.src=`voo/v${String(i+1).padStart(2,'0')}.webp`};
+ const pedeClipe=()=>{if(pediu)return;pediu=true;
+  const comeca=()=>{for(let i=0;i<NV;i+=4)baixa(i);baixa(NV-1);const resto=()=>{for(let i=0;i<NV;i++)baixa(i)};scrollY>0?resto():addEventListener('scroll',resto,{once:true,passive:true})};
+  document.readyState=='complete'?comeca():addEventListener('load',comeca)};
+ let tl,ctx;
+ const monta=()=>{ctx?.revert();cel=emPe();raiz.classList.toggle('voa',cel);ctx=gsap.context(()=>{
+ tl=gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'.palco',start:'top top',end:'bottom bottom',scrub:.6}});
+ tl.to(S,{p:1,duration:1},0)
+  .to('.capa',{yPercent:18,autoAlpha:0,duration:.13},.03)
+  .fromTo(cena,{'--som':1},{'--som':.35,duration:.15},.03);
+ if(cel){
+  // celular: a quadra vermelha vira a arena real com o clipe do Flow, quadro a quadro
+  pedeClipe();
+  tl.fromTo('#f1',{autoAlpha:0,scale:.86,transformOrigin:'0 100%'},{autoAlpha:1,scale:1,duration:.07},.19)
+   .to('#f1',{autoAlpha:0,scale:1.08,duration:.05},.37)
+   .to(cena,{'--som':0,duration:.06},.4)
+   .fromTo('#voo',{autoAlpha:0},{autoAlpha:1,duration:.03},.47)
+   .to(F,{q:NV-1,duration:.18,onUpdate:desenhaVoo},.5)
+   .fromTo('.real',{autoAlpha:0},{autoAlpha:1,duration:.04},.66)
+   .fromTo('#f2',{autoAlpha:0,x:-60},{autoAlpha:1,x:0,duration:.05},.68)
+   .to('#f2',{autoAlpha:0,x:60,duration:.05},.9)
+   .fromTo(cena,{'--fim':0},{'--fim':1,duration:.08},.92);
+ }else{
+  tl.fromTo('#f1',{autoAlpha:0,scale:.86,transformOrigin:'0 100%'},{autoAlpha:1,scale:1,duration:.09},.34)
+  .to('#f1',{autoAlpha:0,scale:1.08,duration:.07},.56)
+  .set('.real',{visibility:'visible'},.57)
+  .fromTo('.real',{'--ra':'0%'},{'--ra':'150%',duration:.2,ease:'power2.in'},.57)
+  .fromTo('.real img',{scale:1.35},{scale:1,duration:.4},.57)
+  .fromTo('#f2',{autoAlpha:0,x:-60},{autoAlpha:1,x:0,duration:.07},.74)
+  .to('#f2',{autoAlpha:0,x:60,duration:.05},.92)
+  .fromTo(cena,{'--fim':0},{'--fim':1,duration:.1},.9);
+ }
+ })};
+ monta();
+ // ao girar ou mudar a largura: refaz a abertura no modo certo e devolve a pessoa ao mesmo ponto da página
+ const TOPO=68,marcos=[...document.querySelectorAll('.palco,#reserva,.campos>:not(.envia),#aulas,#aulas .foto,.turma,.grito,#dia,#dia .c>*,#chegar,.rotas,.marca,footer')];
+ let larg=innerWidth,onde=null,espera;
+ const guarda=()=>{if(innerWidth!==larg)return;let m=marcos[0];for(const x of marcos)if(x.getBoundingClientRect().top<=TOPO+2)m=x;const b=m.getBoundingClientRect();onde=m===marcos[0]?[m,-b.top/(b.height-innerHeight)]:[m,(TOPO-b.top)/b.height]};
+ addEventListener('scroll',guarda,{passive:true}); guarda();
+ addEventListener('resize',()=>{if(innerWidth===larg)return;clearTimeout(espera);espera=setTimeout(()=>{
+  if(cel!==emPe())monta(); ScrollTrigger.refresh();
+  const[m,f]=onde,b=m.getBoundingClientRect(),t=b.top+scrollY,y=Math.round(m===marcos[0]?t+f*(b.height-innerHeight):t+f*b.height-TOPO);
+  lenis?.resize(); lenis?lenis.scrollTo(y,{immediate:true,force:true}):scrollTo(0,y);
+  larg=innerWidth; ScrollTrigger.update(); tl.scrollTrigger.getTween?.()?.progress(1); barra(); guarda()},280)});
+ // bolinha do menu acompanha a seção
+ const m=$('header nav i');
+ document.querySelectorAll('header nav a').forEach(a=>ScrollTrigger.create({trigger:a.hash,start:'top 50%',end:'bottom 50%',onToggle:s=>{
+  if(!s.isActive){gsap.to(m,{opacity:0,duration:.2});return}
+  const x=a.offsetLeft+a.offsetWidth/2;gsap.to(m,{opacity:1,duration:.1,overwrite:'auto'});gsap.to(m,{x,rotation:x,duration:.5,ease:'power2.inOut'});gsap.fromTo(m,{y:-16},{y:0,duration:.6,ease:'bounce.out'})}}));
+ document.querySelectorAll('#aulas .foto img,.grito img').forEach(i=>gsap.fromTo(i,{scale:1.18},{scale:1,ease:'none',scrollTrigger:{trigger:i.parentNode,start:'top bottom',end:'bottom 40%',scrub:true}}));
+ document.fonts.ready.then(()=>{if(window.SplitText)SplitText.create('#titulo',{type:'words,lines',mask:'lines',linesClass:'ln',autoSplit:true,onSplit:s=>gsap.from(s.words,{yPercent:110,duration:.8,stagger:.06,ease:'power4.out'})});ScrollTrigger.refresh()});
+}
+barra();
+
+// parede das placas: 48 quadros do vídeo real, carregados só quando chega perto
+{
+ const tela=$('#parede'),c=tela.getContext('2d'),N=48,qs=[];let alvo=calmo?24:0,visto=-1;
+ const desenha=()=>{let i=alvo;while(i>0&&!(qs[i]?.complete&&qs[i].naturalWidth))i--;const q=qs[i];if(q?.naturalWidth&&i!==visto){visto=i;c.drawImage(q,0,0,600,750)}};
+ const anda=()=>{if(calmo)return;const b=tela.getBoundingClientRect(),p=(innerHeight*.92-b.top)/(innerHeight*.84+b.height*.55);alvo=Math.round(Math.min(1,Math.max(0,p))*(N-1));desenha()};
+ new IntersectionObserver(([e],o)=>{if(!e.isIntersecting)return;o.disconnect();for(let i=0;i<N;i++){if(calmo&&i!==alvo)continue;const im=qs[i]=new Image();im.onload=()=>{visto=-1;desenha()};im.src=`quadros/q${String(i+1).padStart(2,'0')}.webp`}anda();addEventListener('scroll',anda,{passive:true})},{rootMargin:'1200px'}).observe(tela);
+ const v=$('#acai');if(!calmo)new IntersectionObserver(([e])=>{e.isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.15}).observe(v);
+}
+
+/* ---------- a quadra em 3D ---------- */
+async function quadra(){
+ const T=await import('three'), tela=$('#quadra'), cena=$('.cena');
+ const r=new T.WebGLRenderer({canvas:tela,antialias:true,powerPreference:'high-performance'});
+ r.setPixelRatio(Math.min(devicePixelRatio,innerWidth<900?1.75:1.5)); r.shadowMap.enabled=true; r.shadowMap.type=T.PCFShadowMap;
+ const s=new T.Scene(), cam=new T.PerspectiveCamera(50,1,.1,80);
+ const V=(x,y,z)=>new T.Vector3(x,y,z), C=h=>new T.Color(h);
+ const tons=[]; // cada material tem o tom vermelho e o tom de areia
+ const mat=(a,b,o={})=>{const m=new T.MeshLambertMaterial({color:a,...o});tons.push([m,C(a),C(b)]);return m};
+ const mSand=mat('#ec3324','#ecd2a8'),mWall=mat('#d62517','#d8bd90'),mPlaca=mat('#f0564a','#e9d3ad'),mFerro=mat('#a3140b','#a98a5c'),mTeto=mat('#cf2114','#d3b98d',{side:T.DoubleSide,flatShading:true});
+ s.background=C('#e63022'); s.fog=new T.Fog('#e63022',14,46);
+ const ceuA=C('#ee4a3c'),ceuB=C('#e3c9a0');
+ const hemi=new T.HemisphereLight('#fff','#ff9c90',2.1); s.add(hemi);
+ const sol=new T.DirectionalLight('#fff',2.2); sol.position.set(-7,13,9); sol.castShadow=true;
+ sol.shadow.mapSize.set(1024,1024); Object.assign(sol.shadow.camera,{left:-10,right:10,top:12,bottom:-12,near:1,far:40}); sol.shadow.bias=-.002; sol.shadow.normalBias=.04; s.add(sol);
+
+ // areia com pegadas
+ let sem=7; const rnd=()=>(sem=(sem*16807)%2147483647)/2147483647;
+ {const g=new T.PlaneGeometry(30,44,150,220).rotateX(-Math.PI/2),p=g.attributes.position;
+  const pe=[...Array(420)].map(()=>[(rnd()-.5)*15,(rnd()-.5)*26,.13+rnd()*.17,.05+rnd()*.08]); pe.push([0,-5,.62,.2]);
+  const grade=new Map(); pe.forEach(q=>{for(let i=-1;i<2;i++)for(let j=-1;j<2;j++){const k=(Math.round(q[0])+i)+','+(Math.round(q[1])+j);(grade.get(k)||grade.set(k,[]).get(k)).push(q)}});
+  for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i);let y=Math.sin(x*1.3+z*.7)*.03+Math.sin(z*2.1-x*.6)*.025+(rnd()-.5)*.035;
+   for(const q of grade.get(Math.round(x)+','+Math.round(z))||[]){const d=((x-q[0])**2+(z-q[1])**2)/(q[2]*q[2]);y+=q[3]*(-Math.exp(-d)+.55*Math.exp(-((Math.sqrt(d)-1.5)**2)*4))}
+   p.setY(i,y)}
+  g.computeVertexNormals(); const m=new T.Mesh(g,mSand); m.receiveShadow=true; s.add(m)}
+
+ const caixa=(w,h,d,x,y,z,m,sh)=>{const b=new T.Mesh(new T.BoxGeometry(w,h,d),m);b.position.set(x,y,z);b.castShadow=!!sh;b.receiveShadow=true;s.add(b);return b};
+ // fitas da quadra
+ const mFita=new T.MeshLambertMaterial({color:'#fff'});
+ for(const x of[-4,4])caixa(.07,.03,16,x,.11,0,mFita); for(const z of[-8,8])caixa(8,.03,.07,0,.11,z,mFita);
+ // paredes e placas
+ for(const l of[-1,1]){caixa(.25,2.3,30,l*7.2,1.1,-1,mWall);for(let i=0;i<9;i++)caixa(.06,1.25,1.7,l*7.04,1.35,-13+i*2.8,mPlaca)}
+ caixa(14.6,2.3,.25,0,1.1,-15,mWall); for(let i=0;i<5;i++)caixa(1.8,1.25,.06,-5.2+i*2.6,1.35,-14.84,mPlaca);
+ // treliças: pilares e arcos
+ const barras=[]; const barra3=(a,b,e)=>barras.push([a,b,e]);
+ const arco=(a,R=0)=>V(Math.sin(a)*(9.2+R),Math.cos(a)*(9.2+R)-1.9,0), A=.9;
+ for(let z=-14;z<=12;z+=5.2){
+  for(const l of[-1,1]){const x=l*6.75;const o=.22;for(const d of[-o,o])barra3(V(x+d,0,z),V(x+d,4,z),.045);for(let y=0;y<4;y+=.5){const f=(y*2)%2?-1:1;barra3(V(x-o*f,y,z),V(x+o*f,y+.5,z),.022)}}
+  const n=18;for(let i=0;i<n;i++){const a=-A+i*2*A/n,b=a+2*A/n,q=[arco(a),arco(b),arco(a,.45),arco(b,.45)];q.forEach(v=>v.z=z);barra3(q[0],q[1],.04);barra3(q[2],q[3],.04);barra3(i%2?q[0]:q[2],i%2?q[3]:q[1],.022)}
+ }
+ for(let i=0;i<9;i++){const a=arco(-A+i*2*A/8,.5);barra3(V(a.x,a.y,-15),V(a.x,a.y,13),.035)}
+ {const im=new T.InstancedMesh(new T.BoxGeometry(1,1,1),mFerro,barras.length),o=new T.Object3D();barras.forEach(([a,b,e],i)=>{o.position.copy(a).lerp(b,.5);o.lookAt(b);o.scale.set(e*2,e*2,a.distanceTo(b));o.updateMatrix();im.setMatrixAt(i,o.matrix)});im.frustumCulled=false;s.add(im)}
+ // telhado de telha ondulada
+ {const g=new T.PlaneGeometry(1,28,20,150),p=g.attributes.position;for(let i=0;i<p.count;i++){const a=p.getX(i)*2*A*1.03,z=p.getY(i)-1,v=arco(a,.56+(Math.round((p.getY(i)+14)/28*150)%2)*.08);p.setXYZ(i,v.x,v.y,z)}g.computeVertexNormals();s.add(new T.Mesh(g,mTeto))}
+ // chuva: só do lado de fora
+ const N=420,gc=new T.BufferGeometry(),pc=new Float32Array(N*6);for(let i=0;i<N;i++){const fora=rnd()<.6,x=fora?(rnd()-.5)*34:(rnd()<.5?-1:1)*(7.8+rnd()*7),z=fora?-16-rnd()*7:-14+rnd()*20,y=rnd()*14;pc.set([x,y,z,x+.05,y+.75,z],i*6)}
+ gc.setAttribute('position',new T.BufferAttribute(pc,3)); const mChuva=new T.LineBasicMaterial({color:'#fff',transparent:true,opacity:0}); const chuva=new T.LineSegments(gc,mChuva);chuva.frustumCulled=false;s.add(chuva);
+
+ // rede: altura muda com o esporte
+ const rede=new T.Group(); s.add(rede);
+ {const L=4.5,h=.95,pt=[];for(let i=0;i<=74;i++){const x=-L+i*2*L/74;pt.push(x,0,0,x,-h,0)}for(let j=1;j<9;j++)pt.push(-L,-j*h/9,0,L,-j*h/9,0);
+  const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pt,3));rede.add(new T.LineSegments(g,new T.LineBasicMaterial({color:'#fff',transparent:true,opacity:.5})));
+  const f=new T.MeshLambertMaterial({color:'#ffe23b'});for(const y of[0,-h]){const b=new T.Mesh(new T.BoxGeometry(L*2,.08,.03),f);b.position.y=y;b.castShadow=true;rede.add(b)}}
+ const mPoste=mat('#7d0d07','#7d6238'); for(const l of[-1,1]){const p=new T.Mesh(new T.CylinderGeometry(.07,.07,2.8,16),mPoste);p.position.set(l*4.6,1.4,0);p.castShadow=true;s.add(p)}
+ const alt={bt:1.72,vl:2.43,fv:2.18};
+
+ // bolas: textura desenhada ponto a ponto
+ const W=384,H=192;
+ const pele=f=>{const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),im=x.createImageData(W,H);for(let j=0;j<H;j++)for(let i=0;i<W;i++){const a=i/W*Math.PI*2,b=(j+.5)/H*Math.PI,q=f(-Math.cos(a)*Math.sin(b),Math.cos(b),Math.sin(a)*Math.sin(b)),k=(j*W+i)*4;im.data[k]=q[0];im.data[k+1]=q[1];im.data[k+2]=q[2];im.data[k+3]=255}x.putImageData(im,0,0);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=4;return t};
+ const cur=[...Array(150)].map((_,i)=>{const t=i/150*Math.PI*2,a=.72,b=.28,v=[a*Math.cos(t)+b*Math.cos(3*t),a*Math.sin(t)-b*Math.sin(3*t),2*Math.sqrt(a*b)*Math.sin(2*t)];return v});
+ const gomos=(c1,c2,c3)=>(x,y,z)=>{const a=Math.abs(x),b=Math.abs(y),c=Math.abs(z);let u,v,k;if(a>=b&&a>=c){u=y/a;v=z/a;k=0}else if(b>=c){u=z/b;v=x/b;k=1}else{u=x/c;v=y/c;k=2}
+  const t=Math.atan(v)/(Math.PI/4)*1.5+1.5,n=Math.min(2,Math.floor(t)),d=Math.min(t-n,n+1-t),e=1-Math.abs(Math.atan(u)/(Math.PI/4));if(d<.045||e<.035)return[60,40,30];return n==1?c2:(k+n)%2?c1:c3};
+ const pelesF={bt:(x,y,z)=>{let m=-1;for(const q of cur){const d=x*q[0]+y*q[1]+z*q[2];if(d>m)m=d}const n=(Math.random()-.5)*26;return m>.9965?[255,255,250]:[208+n,232+n,38+n]},vl:gomos([255,208,28],[255,255,255],[28,76,196]),fv:gomos([255,255,255],[28,24,24],[255,255,255])};
+ const peles={}; const pega=k=>peles[k]||(peles[k]=pele(pelesF[k]));
+ const bola=new T.Group(), esf=new T.Mesh(new T.SphereGeometry(1,48,32),new T.MeshStandardMaterial({roughness:.75}));esf.castShadow=true;bola.add(esf);s.add(bola);
+ const raio={bt:.5,vl:.66,fv:.66};
+ // raquete de beach tennis
+ const raq=new T.Group();
+ {const f=new T.Shape();f.absellipse(0,0,.86,.98,0,Math.PI*2);for(let j=-3;j<4;j++)for(let i=-3;i<4;i++){const x=i*.2+(j%2?.1:0),y=j*.19;if((x/.62)**2+(y/.72)**2<1){const h=new T.Path();h.absellipse(x,y,.045,.045,0,Math.PI*2);f.holes.push(h)}}
+  const o={depth:.12,bevelEnabled:true,bevelSize:.035,bevelThickness:.035,bevelSegments:3,curveSegments:14},m1=new T.MeshStandardMaterial({color:'#fff',roughness:.5}),m2=new T.MeshStandardMaterial({color:'#1a0705',roughness:.7});
+  const a=new T.Mesh(new T.ExtrudeGeometry(f,o),m1);const g=new T.Shape();g.moveTo(-.4,-.8);g.quadraticCurveTo(-.13,-1.2,-.12,-1.4);g.lineTo(.12,-1.4);g.quadraticCurveTo(.13,-1.2,.4,-.8);const b=new T.Mesh(new T.ExtrudeGeometry(g,o),m1);const c=new T.Mesh(new T.CylinderGeometry(.13,.14,.95,20),m2);c.position.set(0,-1.8,.06);raq.add(a,b,c);raq.children.forEach(q=>q.castShadow=true);s.add(raq)}
+
+ const K=a=>new T.CatmullRomCurve3(a.map(q=>V(...q)));
+ const ret=()=>innerWidth/innerHeight<.8;
+ const cC=K([[2.6,2.3,11],[.9,1,8.2],[0,1.2,5.2],[0,4.3,1.2],[0,4.4,-3.6]]),cO=K([[0,2.3,0],[0,2.1,0],[0,5.6,-5],[0,1.1,-6],[0,0,-5.1]]),cB=K([[.5,2.5,5.4],[-.5,1.9,3],[.9,5.2,-1.5],[.5,2.7,-4.5],[0,.6,-5]]);
+ const E={tam:1,giro:0,pulo:0,rede:alt[arena.esp],raq:arena.esp=='bt'?1:0}; let esp=arena.esp; esf.material.map=pega(esp);
+ const tam=()=>{const w=cena.clientWidth,h=cena.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.fov=ret()?60:46;cam.updateProjectionMatrix()}; tam(); new ResizeObserver(tam).observe(cena);
+ const P=V(),Q=V(),B=V(),lerp=(a,b,t)=>a+(b-a)*t,suave=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
+ const quadro=t=>{
+  const x=Math.min(.9999,Math.max(0,S.p)),voa=cel&&anima,p=voa?(x<.29?.5*suave(0,.28,x):.5-.38*suave(.29,.46,x)):x,vai=voa?suave(.29,.42,x):0; cC.getPoint(p,P);cO.getPoint(p,Q);cB.getPoint(p,B);
+  const viva=1-suave(.85,1,p), ret1=ret();
+  cam.position.copy(P);cam.lookAt(Q);
+  const w=cena.clientWidth,h=cena.clientHeight,dv=(ret1?.21:h<=560?.2:.15)*(1-suave(0,.25,p)); cam.setViewOffset(w,h,0,h*dv,w,h);
+  bola.position.copy(B); if(!ret1)bola.position.x+=1.75*(1-suave(0,.3,p))+2.6*suave(.3,.45,p)*(1-suave(.55,.72,p));
+  bola.position.y+=(Math.sin(t*1.6)*.09+E.pulo)*viva+vai*9; bola.visible=vai<.98;
+  const R=raio[esp]*E.tam*(ret1?.86:1); bola.scale.setScalar(Math.max(.001,R));
+  esf.rotation.set(t*.35*viva+p*14+E.giro,.5+t*.2*viva,.35);
+  const q=E.raq*(1-suave(.12,.3,p))*(voa&&x>.28?0:1); raq.visible=q>.01; raq.scale.setScalar(Math.max(.001,q*(ret1?.82:.72)));raq.position.set(bola.position.x-(ret1?.75:.55),B.y-(ret1?.35:.2)-suave(0,.3,p)*2+Math.sin(t*1.6+1)*.05,B.z-.9);raq.rotation.set(-.2,.35+Math.sin(t*.8)*.12+E.giro*.08,.5);
+  rede.position.y=lerp(E.rede,alt.bt,vai);
+  const v=suave(.74,.97,p); for(const[m,a,b]of tons)m.color.lerpColors(a,b,v); s.background.lerpColors(ceuA,ceuB,v);s.fog.color.copy(s.background);
+  hemi.groundColor.set('#ff9c90').lerp(C('#fff'),v);
+  mChuva.opacity=.55*suave(.2,.38,p)*(1-suave(.6,.75,p)); chuva.visible=mChuva.opacity>.01; if(chuva.visible)chuva.position.y=-((t*13)%6)+2;
+  if(!voa&&p>.55&&p<.8){cam.updateMatrixWorld();bola.updateMatrixWorld();const c=bola.position.clone().project(cam);cena.style.setProperty('--bx',(c.x*50+50)+'%');cena.style.setProperty('--by',(50-c.y*50)+'%')}
+  if(x<(voa?.53:.82)||!anima)r.render(s,cam)};
+ window.__q=quadro;
+ quadro(.6); tela.classList.add('on');
+ if(!anima){addEventListener('esporte',ev=>{esp=ev.detail;esf.material.map=pega(esp);E.rede=alt[esp];E.raq=esp=='bt'?1:0;quadro(.6)});new ResizeObserver(()=>quadro(.6)).observe(cena);return}
+ let vis=true; new IntersectionObserver(([e])=>{vis=e.isIntersecting}).observe(cena);
+ gsap.ticker.add(t=>{if(vis&&!document.hidden&&!window.__para)quadro(t)});
+ const saque=()=>{gsap.timeline().to(E,{pulo:1.3,duration:.38,ease:'power2.out'}).to(E,{pulo:0,duration:.75,ease:'bounce.out'});gsap.to(E,{giro:'+=9',duration:1.2,ease:'power2.out'})};
+ addEventListener('esporte',ev=>{const n=ev.detail;gsap.to(E,{rede:alt[n],duration:.9,ease:'back.out(1.8)'});gsap.to(E,{raq:n=='bt'?1:0,duration:.45,ease:n=='bt'?'back.out(1.6)':'power2.in'});gsap.to(E,{giro:'+=7',duration:1.1,ease:'power2.out'});
+  gsap.timeline().to(E,{tam:0,duration:.18,ease:'power2.in',onComplete:()=>{esp=n;esf.material.map=pega(n)}}).to(E,{tam:1,duration:.6,ease:'back.out(2)'})});
+ const ray=new T.Raycaster(); tela.addEventListener('click',ev=>{const b=tela.getBoundingClientRect();ray.setFromCamera(new T.Vector2((ev.clientX-b.left)/b.width*2-1,1-(ev.clientY-b.top)/b.height*2),cam);if(ray.intersectObjects([esf,...raq.children]).length)saque()});
+}
+quadra().catch(()=>{ /* sem WebGL fica a imagem da quadra */ });
+</script>
+</body>
+</html>
